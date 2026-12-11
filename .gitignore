@@ -1,0 +1,5 @@
+# Local player preferences and runtime artifacts
+NTDHub/
+NTDHubUI/
+*.pending
+*.bak
