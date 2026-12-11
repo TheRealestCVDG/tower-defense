@@ -1,4 +1,4 @@
--- NTDHub 0.1.0 - Noob Tower Defense 2 lobby helpers
+-- NTDHub 0.1.1 - Noob Tower Defense 2 lobby helpers
 -- Built from observed lobby interfaces, 2026-12-12.
 -- Re-running replaces this UI and stops its previous workers.
 local Players = game:GetService("Players")
