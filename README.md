@@ -8,9 +8,11 @@ supports: shenanigans td (slighty broken)
 
 [NTDHub.lua](NTDHub.lua) is the Noob Tower Defense 2 lobby hub. It uses WindUI and includes:
 
+- Auto join empty elevators, select map/mode/modifiers, and auto start matches.
 - Auto summon with one/ten pulls, a delay, and a gold reserve.
 - Auto claim daily, playtime, and eligible season pass rewards.
 - Auto open selected crates already in your inventory.
+- ShenTD-style named config profiles (save, load, delete, autoload, reset) in Settings.
 
 See [NTDHub documentation](docs/NTDHub.md) for controls, requirements, and validation limits.
 
@@ -20,7 +22,7 @@ To load the current main-branch build in a compatible Luau environment:
 loadstring(game:HttpGet("https://raw.githubusercontent.com/TheRealestCVDG/tower-defense/main/NTDHub.lua"))()
 ```
 
-Preferences persist when file APIs are available. Automation starts off each session. Right Shift or the floating NTDHub button toggles the window.
+Named configs (including autoload) and session preferences persist when file APIs are available. Automation starts off unless an Autoload config is configured. Right Shift or the floating NTDHub button toggles the window.
 
 ## Shared development
 
